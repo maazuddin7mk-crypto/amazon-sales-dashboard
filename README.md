@@ -1,50 +1,38 @@
-# 📊 Amazon Sales Performance Dashboard
+#  Amazon Sales Performance Dashboard
 
-## 🔹 Overview
+##  Overview
 
 This project analyzes Amazon sales data (₹78M+ revenue) to uncover key business insights related to revenue trends, order performance, and operational efficiency. The results are presented through an interactive Power BI dashboard.
 
----
-
-## 🔹 Objective
+##  Objective
 
 The goal of this project is to transform raw sales data into meaningful insights that can support data-driven decision-making and improve business performance.
 
----
-
-## 🔹 Key Insights
+##  Key Insights
 
 * Over **85% of orders were successfully fulfilled**, indicating strong operational performance
 * **Cancellation rate below 10%**, highlighting efficient order management
 * **Consistent monthly revenue trends**, showing stable business performance
 * Identified **high-performing product categories and sales patterns**
 
----
-
-## 🔹 Dashboard Preview
+##  Dashboard Preview
 
 ![Dashboard](images/dashboard_overview.png)
 
----
-
-## 🔹 KPIs Tracked
+##  KPIs Tracked
 
 * Total Revenue
 * Total Orders
 * Average Order Value (AOV)
 * Total Quantity Sold
 
----
-
-## 🔹 Tools & Technologies
+##  Tools & Technologies
 
 * **Power BI** – Dashboard creation & data visualization
 * **Python (Pandas, NumPy)** – Data cleaning and analysis
 * **Jupyter Notebook** – Exploratory Data Analysis (EDA)
 
----
-
-## 🔹 Project Structure
+##  Project Structure
 
 ```
 amazon-sales-dashboard/
@@ -56,21 +44,17 @@ amazon-sales-dashboard/
 └── README.md
 ```
 
----
-
-## 🔹 How to Use
+##  How to Use
 
 1. Open the `.pbix` file in Power BI Desktop to explore the dashboard
 2. View the notebook for step-by-step data analysis
 3. Use filters and visuals in the dashboard to interact with the data
 
----
-
-## 🔹 Conclusion
+##  Conclusion
 
 This project demonstrates an end-to-end data analysis workflow — from data cleaning and exploration to visualization and insight generation — helping convert raw data into actionable business insights.
 
-## 📁 Dataset
+##  Dataset
 
 Due to file size limitations, the dataset is hosted externally.
 
